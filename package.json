@@ -1,0 +1,20 @@
+{
+  "name": "seo-llm-backend",
+  "version": "1.0.0",
+  "description": "Scraper + generatore docx per SEO LLM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "puppeteer": "^21.11.0",
+    "jszip": "^3.10.1",
+    "docxtemplater": "^3.47.0",
+    "pizzip": "^3.1.6"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
